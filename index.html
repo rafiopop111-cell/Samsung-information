@@ -1,0 +1,323 @@
+<!doctype html>
+<html lang="bn"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Samsung Information</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect width='40' height='40' rx='11' fill='%231450d8'/%3E%3Ctext x='20' y='27' font-size='19' font-family='Arial' font-weight='bold' text-anchor='middle' fill='white'%3ESI%3C/text%3E%3C/svg%3E">
+<style>
+:root{--bg:linear-gradient(160deg,#000,#07122e 55%,#0b2a63);--t:#eef5ff;--m:#9db1d1;--g:rgba(255,255,255,.07);--l:rgba(130,200,255,.2);--a:#35c7ff}
+.light{--bg:linear-gradient(160deg,#f5f9ff,#d6e6ff);--t:#0b1730;--m:#4d6186;--g:rgba(255,255,255,.65);--l:rgba(20,80,216,.18);--a:#1450d8}
+*{box-sizing:border-box}body{margin:0;min-height:100vh;background:var(--bg) fixed;color:var(--t);font:16px/1.5 system-ui,sans-serif}
+main,header{max-width:1100px;margin:auto;padding:14px}h1{font-size:clamp(2rem,8vw,3.6rem);line-height:1.1;margin:18px 0 6px}
+p{color:var(--m);margin:4px 0}.g{background:var(--g);border:1px solid var(--l);border-radius:22px;backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);padding:16px}
+button,input,select{font:inherit;color:var(--t);background:var(--g);border:1px solid var(--l);border-radius:13px;padding:9px 13px}option{color:#000}
+button{cursor:pointer}button.on{background:var(--a);color:#001}header,.row{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+header b{margin-right:auto;font-size:1.15rem}#q{width:100%;margin:14px 0 8px}
+#list{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:12px;margin-top:14px}h3{margin:0}
+dialog{width:min(94vw,900px);background:#0a1738;color:var(--t);border:1px solid var(--l);border-radius:22px}.light dialog{background:#fff}
+.sc{overflow-x:auto}table{border-collapse:collapse;width:100%}td,th{border-bottom:1px solid var(--l);padding:8px;text-align:left;min-width:110px}
+header{position:sticky;top:0;z-index:2;backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px)}header b{width:100%}
+h1{font-size:clamp(1.7rem,7vw,3.4rem)}#q{padding:13px 16px}.row select{flex:1}
+#list{grid-template-columns:repeat(auto-fill,minmax(min(100%,160px),1fr));gap:10px}
+article.g{display:flex;flex-direction:column;padding:13px}article h3{font-size:1rem;line-height:1.3}article p{font-size:.85rem;flex:1}
+article .row{display:grid;grid-template-columns:1fr auto;gap:6px;margin-top:8px}article [data-a=view]{grid-column:1/-1}article button{font-size:.85rem;padding:7px}
+dialog{padding:18px;max-height:85vh}dialog::backdrop{background:rgba(0,0,0,.65)}dialog h2{margin:0 0 8px}th{color:var(--m);font-weight:500}td,th{min-width:96px}
+@media(max-width:600px){dialog{margin:auto auto 0;width:100%;max-width:100%;border-radius:22px 22px 0 0}}
+.x{position:sticky;top:0;float:right;z-index:5;width:44px;height:44px;padding:0;border-radius:50%;background:#1450d8;color:#fff;font-size:1.2rem;box-shadow:0 4px 14px #0008}
+dialog h2{font-size:1.5rem;margin-right:52px}
+#pic{display:flex;flex-direction:column;align-items:center;justify-content:center;padding:14px;border-radius:22px;background:radial-gradient(circle at 50% 30%,rgba(53,199,255,.22),transparent 70%);border:1px solid var(--l)}
+.up{display:inline-block;margin:12px 0;padding:8px 16px;border:1px dashed var(--a);border-radius:99px;color:var(--a);cursor:pointer}
+.tiles{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:12px 0}.tiles div{padding:12px;border-radius:16px;background:var(--g);border:1px solid var(--l)}.tiles small{display:block;color:var(--m)}
+#body .sc table tr{display:block;margin:8px 0;padding:10px 14px;border-radius:16px;background:var(--g);border:1px solid var(--l)}
+#body .sc table tr:has(td:only-of-type) th,#body .sc table tr:has(td:only-of-type) td{display:block;border:0;padding:1px 0;min-width:0}
+#body details{margin:12px 0;color:var(--m)}article.g{box-shadow:0 8px 24px #0004}
+/* liquid glass */
+:root{--bg:radial-gradient(60vmax 50vmax at 0% 0%,#1d4ed866,transparent 70%),radial-gradient(55vmax 45vmax at 100% 30%,#0e749055,transparent 70%),radial-gradient(60vmax 50vmax at 20% 100%,#4338ca55,transparent 70%),#05070d;--t:#f4f7fc;--m:#a7b4cc;--g:rgba(255,255,255,.06);--l:rgba(255,255,255,.14);--a:#6cc4ff;--sh:inset 0 1px 0 #ffffff40,inset 0 -1px 0 #ffffff0d,0 10px 30px #00000055;--sheet:rgba(16,22,38,.78)}
+.light{--bg:radial-gradient(60vmax 50vmax at 0% 0%,#93c5fdaa,transparent 70%),radial-gradient(55vmax 45vmax at 100% 30%,#a5f3fc99,transparent 70%),radial-gradient(60vmax 50vmax at 20% 100%,#c7d2feaa,transparent 70%),#eef2f9;--t:#101828;--m:#4b5872;--g:rgba(255,255,255,.55);--l:rgba(255,255,255,.9);--a:#0b63ce;--sh:inset 0 1px 0 #fff,0 8px 24px #1e3a8a1f;--sheet:rgba(244,247,253,.86)}
+body{font-family:'SamsungOne',system-ui,-apple-system,Roboto,sans-serif;-webkit-tap-highlight-color:transparent}
+header{margin-top:8px;border-radius:26px;background:var(--g);border:1px solid var(--l);box-shadow:var(--sh);backdrop-filter:blur(22px) saturate(180%);-webkit-backdrop-filter:blur(22px) saturate(180%);top:8px;width:calc(100% - 16px)}
+header b{letter-spacing:.2px}h1{font-weight:750;letter-spacing:-.02em}
+button,input,select{border-radius:999px;background:linear-gradient(180deg,#ffffff1f,#ffffff08);border:1px solid var(--l);box-shadow:var(--sh);transition:transform .15s}
+button:active{transform:scale(.95)}input:focus,select:focus,button:focus-visible{outline:2px solid var(--a);outline-offset:2px}
+button.on,#body #xs{background:linear-gradient(180deg,#8ad3ff,#2f8fe8);color:#04111f;border-color:#bfe6ff}
+.light input,.light select,.light button:not(.on){background:var(--g)}
+article.g,.tiles div,#body .sc table tr{background:linear-gradient(145deg,#ffffff1c,#ffffff06 45%,#ffffff0f);border:1px solid var(--l);box-shadow:var(--sh);border-radius:24px}
+.light article.g,.light .tiles div,.light #body .sc table tr{background:var(--g)}
+article [data-a=view]{font-weight:600}
+dialog,.light dialog{background:var(--sheet);border:1px solid var(--l);border-radius:30px;box-shadow:var(--sh);backdrop-filter:blur(30px) saturate(180%);-webkit-backdrop-filter:blur(30px) saturate(180%)}
+dialog::backdrop{background:#02040a99;backdrop-filter:blur(6px)}
+@media(max-width:600px){dialog{border-radius:30px 30px 0 0}}
+.x{background:var(--sheet);color:var(--t);border:1px solid var(--l);box-shadow:var(--sh)}
+.amoled{--bg:#000;--sheet:rgba(8,8,10,.92);--a:#5ee0d0;--g:rgba(255,255,255,.05);--l:rgba(255,255,255,.16)}
+.violet{--bg:radial-gradient(60vmax 50vmax at 0% 0%,#7c3aed77,transparent 70%),radial-gradient(55vmax 45vmax at 100% 40%,#db277755,transparent 70%),radial-gradient(60vmax 50vmax at 20% 100%,#4f46e566,transparent 70%),#0d0716;--a:#d8a6ff;--sheet:rgba(30,18,48,.82);--m:#c3b3da}
+header{touch-action:none}#ar{display:none;width:40px;height:36px;padding:0}header.low #ar{display:block;margin:0 auto}
+header.mini{flex-wrap:nowrap;padding:6px 8px 6px 16px;border-radius:999px}header.mini b{width:auto;flex:1;font-size:1rem;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+header.mini>button:not(#ar){display:none}header.mini #ar{margin:0}
+@media print{header,main{display:none}}
+</style></head><body>
+<header><b>SI · Samsung Information</b><button id="fav">♥ পছন্দ</button><button id="cmp">তুলনা (0)</button><button id="th">⚙ সেটিংস</button></header>
+<main><div id="nojs" class="g"><b>ফোনের তালিকা চালু হয়নি।</b><p>এই অ্যাপে JavaScript চলছে না। ফাইলটি Chrome ব্রাউজারে খুলুন।<br>JavaScript is not running here. Open this file in the Chrome browser.</p></div><h1>Discover Every Samsung Galaxy</h1><p>Everything About Samsung Galaxy.</p>
+<input id="q" type="search" placeholder="নাম, প্রসেসর বা সাল দিয়ে খুঁজুন">
+<div class="row"><select id="se"></select><select id="so"><option value="n">নতুন আগে</option><option value="o">পুরনো আগে</option><option value="a">A–Z</option></select>
+<button id="add">+ ফোন যোগ</button><button id="ex">ব্যাকআপ</button><button id="im">ইমপোর্ট</button><input id="f" type="file" accept=".json" hidden></div>
+<p id="cnt"></p><div id="list"></div>
+<p style="margin-top:24px">স্বাধীন তথ্যভিত্তিক প্রজেক্ট, Samsung Electronics-এর সাথে কোনো সম্পর্ক নেই। এগুলো নমুনা তথ্য, অফিসিয়াল সোর্সের সাথে প্রতিটি রেকর্ড যাচাই করা হয়নি। অঞ্চলভেদে প্রসেসর ও স্পেক আলাদা হতে পারে।</p></main>
+<dialog id="d"><button class="x" type="button" onclick="d.close()" aria-label="বন্ধ করুন">✕</button><div id="body"></div><p><button onclick="d.close()">বন্ধ করুন</button></p></dialog>
+<script>
+const $=id=>document.getElementById(id),d=$('d');
+const K=['name','series','year','chip','screen','battery'],L=['নাম','সিরিজ','সাল','প্রসেসর','ডিসপ্লে (ইঞ্চি)','ব্যাটারি (mAh)'];
+const base=`S|S|2010|Exynos 3110|4.0|1500
+S II|S|2011|Exynos 4210|4.3|1650
+S III|S|2012|Exynos 4412|4.8|2100
+S4|S|2013|Snapdragon 600 / Exynos 5410|5.0|2600
+S5|S|2014|Snapdragon 801|5.1|2800
+S6|S|2015|Exynos 7420|5.1|2550
+S7|S|2016|Exynos 8890 / Snapdragon 820|5.1|3000
+S8|S|2017|Exynos 8895 / Snapdragon 835|5.8|3000
+S10|S|2019|Exynos 9820 / Snapdragon 855|6.1|3400
+S20|S|2020|Exynos 990 / Snapdragon 865|6.2|4000
+S21|S|2021|Exynos 2100 / Snapdragon 888|6.2|4000
+S22|S|2022|Exynos 2200 / Snapdragon 8 Gen 1|6.1|3700
+S23|S|2023|Snapdragon 8 Gen 2|6.1|3900
+S24|S|2024|Exynos 2400 / Snapdragon 8 Gen 3|6.2|4000
+S24 Ultra|S|2024|Snapdragon 8 Gen 3|6.8|5000
+S25|S|2025|Snapdragon 8 Elite|6.2|4000
+S25 Ultra|S|2025|Snapdragon 8 Elite|6.9|5000
+S26|S|2026|Exynos 2600 / Snapdragon 8 Elite Gen 5|6.3|4300
+S26+|S|2026|Exynos 2600 / Snapdragon 8 Elite Gen 5|6.7|4900
+S26 Ultra|S|2026|Snapdragon 8 Elite Gen 5|6.9|5000
+Note|Note|2011|Exynos 4210|5.3|2500
+Note 7|Note|2016|Exynos 8890 / Snapdragon 820|5.7|3500
+Note 20 Ultra|Note|2020|Exynos 990 / Snapdragon 865+|6.9|4500
+Fold|Z|2019|Snapdragon 855|7.3|4380
+Z Flip|Z|2020|Snapdragon 855+|6.7|3300
+Z Fold6|Z|2024|Snapdragon 8 Gen 3|7.6|4400
+Z Flip6|Z|2024|Snapdragon 8 Gen 3|6.7|4000
+Z Fold7|Z|2025|Snapdragon 8 Elite|8.0|4400
+Z Flip7|Z|2025|Exynos 2500|6.9|4300
+A54 5G|A|2023|Exynos 1380|6.4|5000
+A55 5G|A|2024|Exynos 1480|6.6|5000
+A15|A|2023|Helio G99|6.5|5000
+M31|M|2020|Exynos 9611|6.4|6000
+F62|F|2021|Exynos 9825|6.7|7000
+J7 (2015)|J|2015|অঞ্চলভেদে ভিন্ন|5.5|3000`.split('\n').map(r=>{const v=r.split('|'),o={};K.forEach((k,i)=>o[k]=v[i]);o.name='Galaxy '+o.name;return o});
+const more=`A|2014:A3,A5;2015:A7,A8;2016:A3 (2016),A5 (2016),A7 (2016),A8 (2016),A9 (2016),A9 Pro;2017:A3 (2017),A5 (2017),A7 (2017);2018:A6,A6+,A6s,A7 (2018),A8 (2018),A8+ (2018),A8 Star,A8s,A9 (2018);2019:A10,A10e,A10s,A20,A20e,A20s,A30,A30s,A40,A50,A50s,A60,A70,A70s,A80,A90 5G;2020:A01,A01 Core,A11,A21,A21s,A31,A41,A42 5G,A51,A51 5G,A71,A71 5G;2021:A02,A02s,A03,A03 Core,A03s,A12,A13 5G,A22,A22 5G,A32,A32 5G,A52,A52 5G,A52s 5G,A72;2022:A04,A04e,A04s,A13,A23,A23 5G,A33 5G,A53 5G,A73 5G;2023:A05,A05s,A14,A14 5G,A15,A15 5G,A24,A25 5G,A34 5G,A54 5G;2024:A06,A16,A16 5G,A35 5G,A55 5G;2025:A06 5G,A07,A17,A17 5G,A26 5G,A36 5G,A56 5G;2026:A07 5G,A07s,A08,A18,A27 5G,A37 5G,A57 5G
+M|2019:M10,M10s,M20,M30,M30s,M40;2020:M01,M01 Core,M01s,M11,M21,M31,M31s,M51;2021:M02,M02s,M12,M21 2021,M22,M32,M32 5G,M42 5G,M52 5G,M62;2022:M04,M13,M13 5G,M23 5G,M33 5G,M53 5G;2023:M14 5G,M34 5G,M44 5G,M54 5G;2024:M05,M15 5G,M35 5G,M55 5G,M55s 5G;2025:M06 5G,M07,M16 5G,M17 5G,M36 5G,M56 5G;2026:M08,M17e 5G,M47 5G
+F|2020:F41;2021:F02s,F12,F22,F42 5G,F52 5G,F62;2022:F13,F23 5G;2023:F04,F14 5G,F34 5G,F54 5G;2024:F05,F15 5G,F55 5G;2025:F06 5G,F07,F16 5G,F17 5G,F36 5G,F56 5G;2026:F08,F70 5G,F70 Pro 5G,F70e 5G
+Tab S|2014:Tab S 8.4,Tab S 10.5;2015:Tab S2 8.0,Tab S2 9.7;2017:Tab S3;2018:Tab S4;2019:Tab S5e,Tab S6;2020:Tab S7,Tab S7+;2022:Tab S8,Tab S8+,Tab S8 Ultra;2023:Tab S9,Tab S9+,Tab S9 Ultra;2024:Tab S10+,Tab S10 Ultra;2025:Tab S11,Tab S11 Ultra;2026:Tab S12+,Tab S12 Ultra
+Tab A|2015:Tab A 8.0,Tab A 9.7;2016:Tab A 7.0 (2016),Tab A 10.1 (2016);2017:Tab A 8.0 (2017);2018:Tab A 10.5;2019:Tab A 8.0 (2019),Tab A 10.1 (2019);2020:Tab A 8.4 (2020),Tab A7;2021:Tab A8;2023:Tab A9,Tab A9+;2025:Tab A11,Tab A11+
+Tab FE|2021:Tab S7 FE;2023:Tab S9 FE,Tab S9 FE+;2025:Tab S10 FE,Tab S10 FE+
+Tab Lite|2014:Tab 3 Lite;2020:Tab S6 Lite;2021:Tab A7 Lite;2022:Tab S6 Lite (2022);2024:Tab S6 Lite (2024);2025:Tab S10 Lite`.split('\n').flatMap(l=>{const [series,r]=l.split('|');return r.split(';').flatMap(g=>{const [year,n]=g.split(':');return n.split(',').map(x=>({name:'Galaxy '+x,series,year,chip:'অজানা',screen:'অজানা',battery:'অজানা'}))})});
+more.forEach(m=>{if(!base.some(b=>b.name===m.name))base.push(m)});
+const SP=`A3,s410,4.5,1900;A5,s410,5.0,2300;A7,s615,5.5,2600;A8,,5.7,3050;A3 (2016),,4.7,2300;A5 (2016),,5.2,2900;A7 (2016),,5.5,3300;A8 (2016),e7420,5.7,3300;A9 (2016),s652,6.0,4000;A9 Pro,s652,6.0,5000;A3 (2017),e7870,4.7,2350;A5 (2017),e7880,5.2,3000;A7 (2017),e7880,5.7,3600;A6,e7870,5.6,3000;A6+,s450,6.0,3500;A6s,s660,6.0,3300;A7 (2018),e7885,6.0,3300;A8 (2018),e7885,5.6,3000;A8+ (2018),e7885,6.0,3500;A8 Star,s660,6.3,3700;A8s,s710,6.4,3400;A9 (2018),s660,6.3,3800
+A10,e7884,6.2,3400;A10e,e7884,5.8,3000;A10s,hP22,6.2,4000;A20,e7884,6.4,4000;A20e,e7884,5.8,3000;A20s,s450,6.5,4000;A30,e7904,6.4,4000;A30s,e7904,6.4,4000;A40,e7904,5.9,3100;A50,e9610,6.4,4000;A50s,e9611,6.4,4000;A60,s675,6.3,3500;A70,s675,6.7,4500;A70s,s675,6.7,4500;A80,s730G,6.7,3700;A90 5G,s855,6.7,4500
+A01,s439,5.7,3000;A01 Core,,5.3,3000;A11,s450,6.4,4000;A21,hP35,6.5,4000;A21s,e850,6.5,5000;A31,hP65,6.4,5000;A41,hP65,6.1,3500;A42 5G,s750G,6.6,5000;A51,e9611,6.5,4000;A51 5G,e980,6.5,4500;A71,s730,6.7,4500;A71 5G,e980,6.7,4500
+A02,,6.5,5000;A02s,s450,6.5,5000;A03,,6.5,5000;A03 Core,,6.5,5000;A03s,hP35,6.5,5000;A12,hP35,6.5,5000;A13 5G,d700,6.5,5000;A22,hG80,6.4,5000;A22 5G,d700,6.6,5000;A32,hG80,6.4,5000;A32 5G,d720,6.5,5000;A52,s720G,6.5,4500;A52 5G,s750G,6.5,4500;A52s 5G,s778G,6.5,4500;A72,s720G,6.7,5000
+A04,,6.5,5000;A04e,hP35,6.5,5000;A04s,e850,6.5,5000;A13,e850,6.6,5000;A23,s680,6.6,5000;A23 5G,s695,6.6,5000;A33 5G,e1280,6.4,5000;A53 5G,e1280,6.5,5000;A73 5G,s778G,6.7,5000
+A05,hG85,6.7,5000;A05s,s680,6.7,5000;A14,,6.6,5000;A14 5G,,6.6,5000;A15,hG99,6.5,5000;A15 5G,d6100+,6.5,5000;A24,hG99,6.5,5000;A25 5G,e1280,6.5,5000;A34 5G,d1080,6.6,5000;A54 5G,e1380,6.4,5000
+A06,hG85,6.7,5000;A16,hG99,6.7,5000;A16 5G,,6.7,5000;A35 5G,e1380,6.6,5000;A55 5G,e1480,6.6,5000;A06 5G,d6300,6.7,5000;A07,hG99,6.7,5000;A17,hG99,6.7,5000;A17 5G,e1330,6.7,5000;A26 5G,e1380,6.7,5000;A36 5G,s6 Gen 3,6.7,5000;A56 5G,e1580,6.7,5000;A27 5G,,,5000;A37 5G,e1480,6.7,5000;A57 5G,e1680,6.7,5000
+M10,e7870,6.22,3400;M20,e7904,6.3,5000;M30,e7904,6.4,5000;M40,s675,6.3,3500;M10s,e7884,6.4,4000;M30s,e9611,6.4,6000;M01,s439,5.7,4000;M01s,hP22,6.2,4000;M11,s450,6.4,5000;M21,e9611,6.4,6000;M31s,e9611,6.5,6000;M51,s730G,6.7,7000
+M02,,6.5,5000;M02s,s450,6.5,5000;M12,e850,6.5,6000;M32,hG80,6.4,6000;M32 5G,d720,6.5,5000;M42 5G,s750G,6.6,5000;M62,e9825,6.7,7000;M22,hG80,6.4,5000;M52 5G,s778G,6.7,5000;M13,e850,6.6,5000;M33 5G,e1280,6.6,;M53 5G,d900,6.7,5000
+M14 5G,e1330,6.6,6000;M34 5G,e1280,6.5,6000;M54 5G,e1380,6.7,6000;M15 5G,d6100+,6.5,6000;M55 5G,s7 Gen 1,6.7,5000;M35 5G,e1380,6.6,6000;M05,hG85,6.7,5000;M06 5G,d6300,6.7,5000;M16 5G,d6300,6.7,5000;M56 5G,e1480,6.7,5000
+F41,e9611,6.4,6000;F02s,s450,6.5,5000;F12,e850,6.5,6000;F22,hG80,6.4,6000;F42 5G,d700,6.6,5000;F23 5G,s750G,6.6,5000;F13,e850,6.6,6000;F14 5G,e1330,6.6,6000;F54 5G,e1380,6.7,6000;F34 5G,e1280,6.5,6000;F15 5G,d6100+,6.5,6000;F55 5G,s7 Gen 1,6.7,5000;F06 5G,d6300,6.7,5000
+Tab S 8.4,,8.4,4900;Tab S 10.5,,10.5,7900;Tab S2 8.0,,8.0,4000;Tab S2 9.7,,9.7,5870;Tab S3,s820,9.7,6000;Tab S4,s835,10.5,7300;Tab S5e,s670,10.5,7040;Tab S6,s855,10.5,7040;Tab S7,s865+,11.0,8000;Tab S7+,s865+,12.4,10090;Tab S8,s8 Gen 1,11.0,8000;Tab S8+,s8 Gen 1,12.4,10090;Tab S8 Ultra,s8 Gen 1,14.6,11200;Tab S9,s8 Gen 2,11.0,8400;Tab S9+,s8 Gen 2,12.4,10090;Tab S9 Ultra,s8 Gen 2,14.6,11200;Tab S10+,d9300+,12.4,10090;Tab S10 Ultra,d9300+,14.6,11200;Tab S11,d9400+,11.0,8400;Tab S11 Ultra,d9400+,14.6,11600;Tab S12+,d9500,12.6,10600;Tab S12 Ultra,d9500,14.6,11600
+Tab A 8.0,,8.0,4200;Tab A 9.7,,9.7,6000;Tab A 10.1 (2016),e7870,10.1,7300;Tab A 10.5,s450,10.5,7300;Tab A 10.1 (2019),e7904,10.1,6150;Tab A 8.0 (2019),,8.0,5100;Tab A 8.4 (2020),e7904,8.4,5000;Tab A7,s662,10.4,7040;Tab A8,,10.5,7040;Tab A9,hG99,8.7,5100;Tab A9+,s695,11.0,7040;Tab A11,hG99,8.7,5100;Tab A11+,,11.0,7040
+Tab S7 FE,,12.4,10090;Tab S9 FE,e1380,10.9,8000;Tab S9 FE+,e1380,12.4,10090;Tab S10 FE,e1580,10.9,8000;Tab S10 FE+,e1580,13.1,10090;Tab A7 Lite,hP22T,8.7,5100;Tab S6 Lite,e9611,10.4,7040;Tab S6 Lite (2024),e1280,10.4,7040;Tab S10 Lite,e1380,10.9,8000`.split(/[;\n]/).map(r=>r.split(','));
+const fill=a=>a.forEach(p=>{const d=SP.find(x=>'Galaxy '+x[0]===p.name);if(!d)return;const c=d[1]&&{e:'Exynos ',s:'Snapdragon ',h:'Helio ',d:'Dimensity '}[d[1][0]]+d[1].slice(1);[['chip',c],['screen',d[2]],['battery',d[3]]].forEach(([k,v])=>{if(v&&p[k]==='অজানা')p[k]=v})});
+fill(base);
+const load=(k,x)=>{try{return JSON.parse(localStorage.getItem(k))||x}catch(e){return x}};
+const save=()=>{try{localStorage.setItem('si_p',JSON.stringify(P));localStorage.setItem('si_f',JSON.stringify(F))}catch(e){alert('এই ব্রাউজারে সেভ করা যাচ্ছে না')}};
+let P=load('si_p',base),F=load('si_f',[]),C=[],onlyFav=false;
+if(!load('si_v2',0)){more.forEach(m=>{if(!P.some(p=>p.name===m.name))P.push(base.find(b=>b.name===m.name))});try{localStorage.setItem('si_p',JSON.stringify(P));localStorage.setItem('si_v2','1')}catch(e){}}
+fill(P);try{if(localStorage.getItem('si_p'))localStorage.setItem('si_p',JSON.stringify(P))}catch(e){}
+const has=v=>v&&v!=='অজানা';
+const esc=s=>String(s??'অজানা').replace(/[&<>"]/g,c=>'&#'+c.charCodeAt(0)+';');
+function series(){const v=$('se').value;$('se').innerHTML='<option value="">সব সিরিজ</option>'+[...new Set(P.map(p=>p.series))].map(s=>`<option value="${esc(s)}">Galaxy ${esc(s)}</option>`).join('');$('se').value=v}
+function draw(){
+const q=$('q').value.toLowerCase().trim(),s=$('se').value,so=$('so').value;
+const r=P.map((p,i)=>[p,i]).filter(([p])=>(!s||p.series===s)&&(!onlyFav||F.includes(p.name))&&K.map(k=>p[k]).join(' ').toLowerCase().includes(q));
+r.sort(([a],[b])=>so==='a'?a.name.localeCompare(b.name):(so==='n'?b.year-a.year:a.year-b.year));
+$('cnt').textContent=r.length+'টি ডিভাইস';
+$('list').innerHTML=r.map(([p,i])=>`<article class="g"><h3>${esc(p.name)}</h3><p>${esc(p.year)}${has(p.screen)?', '+esc(p.screen)+'″':''}${has(p.battery)?'<br>'+esc(p.battery)+' mAh':''}${has(p.chip)?'<br>'+esc(p.chip):''}</p><div class="row"><button data-a="view" data-i="${i}">বিস্তারিত</button><button data-a="c" data-i="${i}" class="${C.includes(p)?'on':''}">তুলনা</button><button data-a="h" data-i="${i}" aria-label="পছন্দ" class="${F.includes(p.name)?'on':''}">♥</button></div></article>`).join('')||'<p>কিছু পাওয়া যায়নি। অন্য নাম লিখে দেখুন।</p>';
+$('cmp').textContent=`তুলনা (${C.length})`}
+const table=a=>`<div class="sc"><table>${K.map((k,i)=>a.some(p=>has(p[k]))?`<tr><th>${L[i]}</th>${a.map(p=>`<td>${has(p[k])?esc(p[k]):'—'}</td>`).join('')}</tr>`:'').join('')}</table></div>${a.some(p=>K.some(k=>!has(p[k])))?'<p>কিছু তথ্য এখনো যোগ হয়নি।</p>':''}`;
+function form(i){const p=i<0?{}:P[i];$('body').innerHTML=`<form id="fm">${K.map((k,n)=>`<p><label>${L[n]}<br><input name="${k}" required value="${i<0?'':esc(p[k])}"></label></p>`).join('')}<button>সেভ করুন</button></form>`;
+$('fm').onsubmit=e=>{e.preventDefault();const o=Object.fromEntries(new FormData(e.target));i<0?P.push(o):P[i]=o;C=[];save();series();draw();d.close()};if(!d.open)d.showModal()}
+const EX={'Galaxy A36 5G':{price:'অফিসিয়াল: ৳46,499 (8/128), ৳48,999 (8/256)। কিছু দোকানে ৳35,299 থেকে; আনঅফিসিয়াল আনুমানিক ৳33,000–38,000 (ডিসেম্বর ২০২৬)',antutu:'6,13,492 (v10, GSMArena)',colors:'Awesome Black, Awesome White, Awesome Lavender, Awesome Lime',
+rows:[['মাপ ও ওজন','162.9 × 78.2 × 7.4 mm, 195 g'],['বডি','সামনে ও পেছনে Gorilla Glass Victus+, প্লাস্টিক ফ্রেম, IP67'],['প্রসেসর ও GPU','Snapdragon 6 Gen 3 (4 nm), 4×2.4 GHz A78 + 4×1.8 GHz A55, Adreno 710'],['সফটওয়্যার','লঞ্চে Android 15, One UI 7; ৬টি পর্যন্ত বড় আপডেট'],['নেটওয়ার্ক ও সিম','GSM / HSPA / LTE / 5G; Dual Nano বা Nano + eSIM'],['ডিসপ্লে','6.7″ Super AMOLED, 1080×2340, 120Hz, HDR10+, 1900 nits peak'],['রিয়ার ক্যামেরা','50 MP (OIS) + 8 MP ultrawide + 5 MP macro'],['সেলফি','12 MP, f/2.2'],['সাউন্ড','Stereo speakers'],['চার্জিং','45W wired'],['সেন্সর','Under-display fingerprint, accelerometer, gyro, compass']]},
+'Galaxy A37 5G':{colors:'Awesome Graygreen, Awesome Lavender, Awesome Charcoal, Awesome White',rows:[['রিয়ার ক্যামেরা','50 MP + 8 MP + 5 MP'],['সেলফি','12 MP'],['সুরক্ষা','IP68']]},
+'Galaxy A35 5G':{colors:'Awesome Iceblue, Awesome Lilac, Awesome Lemon, Awesome Navy'},
+'Galaxy A26 5G':{colors:'Black, White, Mint, Peach Pink',rows:[['রিয়ার ক্যামেরা','50 MP (OIS) + 8 MP + 2 MP'],['সেলফি','13 MP']]},
+'Galaxy A17':{colors:'Black, Blue, Gray'}};
+`A57 5G|6.9 mm, 179 g|Gorilla Glass Victus+, IP68|Exynos 1680 (4 nm), Xclipse 550|লঞ্চে Android 16, One UI 8.5|6.7″ Super AMOLED+, 1080×2340, 120Hz|50 MP (OIS) + 12 MP + 5 MP|12 MP|45W wired|Under-display fingerprint
+A37 5G||IP68|Exynos 1480 (4 nm)||6.7″ Super AMOLED, 1080×2340, 120Hz|50 MP + 8 MP + 5 MP|12 MP|45W wired|Under-display fingerprint
+A56 5G|162.2 × 77.5 × 7.4 mm, 198 g|Gorilla Glass Victus+, অ্যালুমিনিয়াম ফ্রেম, IP67|Exynos 1580 (4 nm), Xclipse 540|লঞ্চে Android 15, One UI 7|6.7″ Super AMOLED, 1080×2340, 120Hz|50 MP (OIS) + 12 MP + 5 MP|12 MP|45W wired|Under-display fingerprint
+A55 5G|161.1 × 77.4 × 8.2 mm, 213 g|Gorilla Glass Victus+, অ্যালুমিনিয়াম ফ্রেম, IP67|Exynos 1480 (4 nm), Xclipse 530|লঞ্চে Android 14, One UI 6.1|6.6″ Super AMOLED, 1080×2340, 120Hz|50 MP (OIS) + 12 MP + 5 MP|32 MP|25W wired|Under-display fingerprint
+A35 5G|161.7 × 78 × 8.2 mm, 209 g|Gorilla Glass Victus+, প্লাস্টিক ফ্রেম, IP67|Exynos 1380 (5 nm), Mali-G68|লঞ্চে Android 14, One UI 6.1|6.6″ Super AMOLED, 1080×2340, 120Hz|50 MP (OIS) + 8 MP + 5 MP|13 MP|25W wired|Under-display fingerprint
+A54 5G|158.2 × 76.7 × 8.2 mm, 202 g|Gorilla Glass 5, প্লাস্টিক ফ্রেম, IP67|Exynos 1380 (5 nm), Mali-G68|লঞ্চে Android 13, One UI 5.1|6.4″ Super AMOLED, 1080×2340, 120Hz|50 MP (OIS) + 12 MP + 5 MP|32 MP|25W wired|Under-display fingerprint
+A26 5G|164 × 77.5 × 7.7 mm, 200 g|Gorilla Glass Victus+, IP67|Exynos 1380|লঞ্চে Android 15, One UI 7|6.7″ Super AMOLED, 1080×2340, 120Hz|50 MP (OIS) + 8 MP + 2 MP|13 MP|25W wired|Side fingerprint
+S25 Ultra|162.8 × 77.6 × 8.2 mm, 218 g|Gorilla Armor 2, টাইটানিয়াম ফ্রেম, IP68|Snapdragon 8 Elite, Adreno 830|লঞ্চে Android 15, One UI 7|6.9″ Dynamic AMOLED 2X, 1440×3120, 120Hz|200 + 50 + 50 (5x) + 10 (3x) MP|12 MP|45W wired, wireless|Ultrasonic fingerprint, S Pen
+S25|146.9 × 70.5 × 7.2 mm, 162 g|Gorilla Glass Victus 2, অ্যালুমিনিয়াম ফ্রেম, IP68|Snapdragon 8 Elite, Adreno 830|লঞ্চে Android 15, One UI 7|6.2″ Dynamic AMOLED 2X, 1080×2340, 120Hz|50 + 12 + 10 MP (3x)|12 MP|25W wired, wireless|Ultrasonic fingerprint
+S24 Ultra|162.3 × 79 × 8.6 mm, 232 g|Gorilla Armor, টাইটানিয়াম ফ্রেম, IP68|Snapdragon 8 Gen 3, Adreno 750|লঞ্চে Android 14, One UI 6.1|6.8″ Dynamic AMOLED 2X, 1440×3120, 120Hz|200 + 50 (5x) + 12 + 10 (3x) MP|12 MP|45W wired, wireless|Ultrasonic fingerprint, S Pen`.split('\n').forEach(l=>{const [n,...v]=l.split('|'),k='Galaxy '+n;
+const rows=['মাপ ও ওজন','বডি','প্রসেসর ও GPU','সফটওয়্যার','ডিসপ্লে','রিয়ার ক্যামেরা','সেলফি','চার্জিং','সেন্সর'].map((t,i)=>[t,v[i]]).filter(r=>r[1]);EX[k]={...EX[k],rows}});
+Object.assign(EX,{'Galaxy S26 Ultra':{colors:'Cobalt Violet, Sky Blue, Black, White, Silver Shadow, Pink Gold',rows:[['মাপ ও ওজন','163.6 × 78.1 × 7.9 mm, 214 g'],['বডি','Gorilla Armor 2, অ্যালুমিনিয়াম ফ্রেম, IP68'],['ডিসপ্লে','6.9″ AMOLED, 1440×3120, 120Hz, Privacy Display'],['RAM ও স্টোরেজ','12/16 GB; 256 GB, 512 GB, 1 TB'],['রিয়ার ক্যামেরা','200 MP (OIS) + 50 MP ultrawide + 10 MP (3x) + 50 MP (5x)'],['সেলফি','12 MP, f/2.2'],['চার্জিং','60W wired, 25W wireless'],['সেন্সর','Under-display fingerprint, S Pen']]},
+'Galaxy S26':{colors:'Cobalt Violet, Sky Blue, Black, White, Silver Shadow, Pink Gold',rows:[['রিয়ার ক্যামেরা','50 MP + 12 MP ultrawide + 10 MP telephoto'],['সেলফি','12 MP, f/2.2']]},
+'Galaxy S26+':{colors:'Cobalt Violet, Sky Blue, Black, White, Silver Shadow, Pink Gold',rows:[['ওজন','190 g'],['রিয়ার ক্যামেরা','50 MP + 12 MP ultrawide + 10 MP telephoto'],['সেলফি','12 MP, f/2.2']]}});
+const tiles=p=>`<div class="tiles">${[['প্রসেসর',p.chip],['ডিসপ্লে',has(p.screen)?p.screen+'″':''],['ব্যাটারি',has(p.battery)?p.battery+' mAh':''],['সাল',p.year]].filter(t=>has(t[1])).map(t=>`<div><small>${t[0]}</small><b>${esc(t[1])}</b></div>`).join('')}</div>`;
+let X=load('si_x',{}),IMG=load('si_img',{});
+const AT=Object.fromEntries(`E7870:143,E7880:161,E7884:190,E7904:183,E9611:247,E850:176,E8890:233,E8895:343,E9820:660,E9825:666,E990:745,E980:440,E1280:450,E1330:440,E1380:600,E1480:700,E1580:900,E1680:1380,E2600:2800,S450:150,S680:280,S695:400,S6 Gen 3:610,S778G:640,S855:610,S835:346,S865+:745,S8 Gen 1:1100,S8 Gen 2:1500,S8 Gen 3:2100,S8 Elite:2600,S8 Elite Gen 5:3200,HP22:150,HP35:148,HG80:250,HG85:260,HG99:400,D700:340,D720:390,D6100+:415,D6300:420,D9300+:2000,D9400+:2870,D9500:3200`.split(',').map(x=>{const [k,v]=x.split(':');return [k.replace(/^E/,'Exynos ').replace(/^S(?=\d)/,'Snapdragon ').replace(/^HP/,'Helio P').replace(/^HG/,'Helio G').replace(/^D(?=\d)/,'Dimensity '),v*1000]}));
+const PR=Object.fromEntries('S26 Ultra:1,04,111 থেকে;S26:91,999;S25 Ultra:1,01,999;S25:72,999;A57 5G:45,199 (8/128);A56 5G:49,499;A37 5G:35,911 (6/128);A27 5G:36,999;A17 5G:29,999;A17:27,299;A18:29,999–34,799;A07:17,199 (4/64);A07s:19,399;A08:23,499;M47 5G:41,999'.split(';').map(x=>{const i=x.indexOf(':');return ['Galaxy '+x.slice(0,i),'প্রায় ৳'+x.slice(i+1)+' (ডিসেম্বর ২০২৬, দোকানভেদে ভিন্ন)']}));
+const CL={'Galaxy A56 5G':'Olive, Lightgray, Graphite, Pink','Galaxy A55 5G':'Iceblue, Lilac, Lemon, Navy','Galaxy A54 5G':'Lime, Graphite, Violet, White','Galaxy S25':'Navy, Icyblue, Mint, Silver','Galaxy S25 Ultra':'Silverblue, Black, Gray, Whitesilver','Galaxy S24':'Black, Gray, Violet, Yellow'};
+function auto(p){const c=String(p.chip).split(' / ').find(c=>AT[c]);
+return {price:PR[p.name]||(p.year<=2022?'পুরনো মডেল, নতুন দাম যোগ করা হয়নি':'দাম পাওয়া যায়নি'),antutu:c?'আনুমানিক '+AT[c].toLocaleString('en-IN')+' ('+c+', v10, প্রসেসর অনুযায়ী)':'তথ্য পাওয়া যায়নি',colors:CL[p.name]}}
+const info=p=>{const o={...auto(p),...EX[p.name]};for(const [k,v] of Object.entries(X[p.name]||{}))if(v)o[k]=v;return o};
+const hex=c=>[['graygreen','#8a9a8b'],['charcoal','#3a3d42'],['black','#22242a'],['white','#e9ebee'],['lavender','#b9a9d9'],['lilac','#c3addb'],['lime','#cfe58a'],['lemon','#efe58c'],['iceblue','#bcd9ec'],['navy','#2b3760'],['blue','#3d6fd1'],['mint','#a9ddc7'],['pink','#f2bcb0'],['gr','#8b9097']].find(x=>c.toLowerCase().includes(x[0]))?.[1]||'#4a6a9a';
+const art=c=>`<svg viewBox="0 0 120 220" height="200" role="img" aria-label="নমুনা ফোন"><rect x="4" y="4" width="112" height="212" rx="20" fill="${c}" stroke="#8fa6c8" stroke-width="3"/>${[34,62,90].map(y=>`<circle cx="30" cy="${y}" r="11" fill="#0c1020" stroke="#9aa8bd" stroke-width="3"/>`).join('')}<text x="60" y="175" text-anchor="middle" font-size="11" fill="#7d8799">SAMSUNG</text></svg>`;
+function photo(p){const c=(info(p).colors||'').split(',').map(x=>x.trim()).filter(Boolean);
+return `<div style="text-align:center"><div id="pic">${IMG[p.name]?`<img src="${esc(IMG[p.name])}" alt="${esc(p.name)}" style="max-height:240px;max-width:100%;border-radius:16px">`:art(c[0]?hex(c[0]):'#4a6a9a')+'<p>নমুনা চিত্র, আসল ডিজাইন নয়</p>'}</div><div class="row" style="justify-content:center">${c.map(n=>`<button type="button" data-c="${hex(n)}"><span style="display:inline-block;width:13px;height:13px;border-radius:50%;background:${hex(n)};border:1px solid #888"></span> ${esc(n)}</button>`).join('')}</div><label class="up">＋ নিজের ছবি যোগ করুন<input type="file" id="pf" accept="image/*" hidden></label></div>`}
+function xtra(p){const x=info(p),r=[['বর্তমান দাম (বাংলাদেশ)',x.price],['AnTuTu স্কোর',x.antutu],['রং',x.colors],...(x.rows||[])].filter(a=>a[1]);
+return `<div class="sc"><table>${r.map(a=>`<tr><th>${a[0]}</th><td>${esc(a[1])}</td></tr>`).join('')}</table></div><details><summary>দাম, AnTuTu ও রং লিখুন</summary>${[['price','দাম'],['antutu','AnTuTu'],['colors','রং (কমা দিয়ে)']].map(([k,l])=>`<p><label>${l}<br><input id="x_${k}" value="${X[p.name]?.[k]?esc(X[p.name][k]):''}"></label></p>`).join('')}<button id="xs">সেভ করুন</button></details>`}
+function bind(p,again){const store=(k,v)=>{try{localStorage.setItem(k,JSON.stringify(v))}catch(e){alert('সেভ করার জায়গা নেই')}};
+$('body').querySelectorAll('[data-c]').forEach(b=>b.onclick=()=>{if(!IMG[p.name])$('pic').querySelector('rect')?.setAttribute('fill',b.dataset.c)});
+$('xs').onclick=()=>{X[p.name]={price:$('x_price').value,antutu:$('x_antutu').value,colors:$('x_colors').value};store('si_x',X);again()};
+$('pf').onchange=e=>{const file=e.target.files[0];if(!file)return;const u=URL.createObjectURL(file),im=new Image();im.onload=()=>{const k=Math.min(1,500/Math.max(im.width,im.height)),c=document.createElement('canvas');c.width=im.width*k;c.height=im.height*k;c.getContext('2d').drawImage(im,0,0,c.width,c.height);IMG[p.name]=c.toDataURL('image/jpeg',.8);store('si_img',IMG);URL.revokeObjectURL(u);again()};im.src=u}}
+const WC={};
+function wiki(name){if(WC[name])return WC[name];
+const t=name.replace(/ 5G$/,'').toLowerCase().replace(/[.*+?^${}()|[\]\\]/g,'\\$&');
+return WC[name]=fetch('https://en.wikipedia.org/api/rest_v1/page/summary/'+encodeURIComponent(('Samsung '+name).replace(/ /g,'_'))).then(r=>{if(r.ok)return r.json();if(r.status===404)return null;throw 0}).then(j=>{
+if(!j||j.type!=='standard'||/ series/i.test(j.title)||!new RegExp(t+'(?![a-z0-9+])','i').test(j.title))return {};
+const u=j.thumbnail&&j.thumbnail.source;return {img:u&&u.includes('/wikipedia/commons/')?u:'',text:j.extract,url:j.content_urls.desktop.page}}).catch(()=>{delete WC[name];return null})}
+function online(p){const box=$('wk'),pic=$('pic');box.textContent='অনলাইন থেকে তথ্য আনা হচ্ছে…';
+wiki(p.name).then(w=>{if($('wk')!==box)return;if(!w){box.textContent='অনলাইন ছবি ও বিবরণ লোড হয়নি। ফাইলটি Chrome-এ খুলে দেখুন।';return}
+if(w.img&&!IMG[p.name])pic.innerHTML=`<img src="${esc(w.img)}" alt="${esc(p.name)}" style="max-height:240px;max-width:100%;border-radius:16px"><p><a style="color:var(--a)" target="_blank" href="${esc(w.url)}">ছবির উৎস: Wikipedia / Wikimedia Commons</a></p>`;
+box.innerHTML=w.text?`<p>${esc(w.text)}</p><p><a style="color:var(--a)" target="_blank" href="${esc(w.url)}">Wikipedia-তে আরও পড়ুন</a></p>`:'<p>এই মডেলের আলাদা Wikipedia পেজ পাওয়া যায়নি।</p>'})}
+if(typeof IntersectionObserver!=='undefined'){
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;const el=e.target;io.unobserve(el);const p=P[el.querySelector('[data-i]').dataset.i];
+const put=src=>{if(!src||!el.isConnected)return;const im=new Image();im.src=src;im.alt=p.name;im.style.cssText='width:100%;height:130px;object-fit:contain;margin-bottom:8px';el.prepend(im)};
+IMG[p.name]?put(IMG[p.name]):wiki(p.name).then(w=>put(w&&w.img))}),{rootMargin:'150px'});
+const watch=()=>$('list').querySelectorAll('article').forEach(a=>io.observe(a));
+new MutationObserver(watch).observe($('list'),{childList:true});setTimeout(watch)}
+function view(i){const p=P[i];$('body').innerHTML=`<h2>${esc(p.name)}</h2>${photo(p)}${tiles(p)}${xtra(p)}<div id="wk"></div><p><a style="color:var(--a)" target="_blank" href="https://www.google.com/search?q=${encodeURIComponent(p.name+' specifications site:samsung.com')}">অফিসিয়াল তথ্য খুঁজুন</a></p><div class="row"><button id="ed">সম্পাদনা</button><button id="del">মুছুন</button></div>`;if(!d.open)d.showModal();d.scrollTop=0;bind(p,()=>view(i));online(p);
+$('ed').onclick=()=>form(i);let sure=false;$('del').onclick=e=>{if(!sure){sure=true;e.target.textContent='নিশ্চিত? আবার চাপুন';return}P.splice(i,1);C=[];save();series();draw();d.close()}}
+$('list').onclick=e=>{const b=e.target.closest('button');if(!b)return;const i=+b.dataset.i,p=P[i],a=b.dataset.a;
+if(a==='view')view(i);
+if(a==='c'){C.includes(p)?C=C.filter(x=>x!==p):C.length<4?C.push(p):alert('সর্বোচ্চ ৪টি ডিভাইস');draw()}
+if(a==='h'){F=F.includes(p.name)?F.filter(x=>x!==p.name):[...F,p.name];save();draw()}};
+$('cmp').onclick=()=>{$('body').innerHTML=C.length<2?'<p>অন্তত ২টি ডিভাইসের "তুলনা" বাটন চাপুন।</p>':table(C);d.showModal()};
+$('fav').onclick=e=>{onlyFav=!onlyFav;e.target.classList.toggle('on');draw()};
+
+$('add').onclick=()=>form(-1);
+$('ex').onclick=()=>{const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([JSON.stringify(P,null,1)],{type:'application/json'}));a.download='si-phones.json';a.click()};
+$('im').onclick=()=>$('f').click();
+$('f').onchange=async e=>{try{const x=JSON.parse(await e.target.files[0].text());if(!Array.isArray(x)||!x.every(p=>p&&typeof p.name==='string'))throw 0;P=x;C=[];save();series();draw()}catch(err){alert('ফাইলটি সঠিক ব্যাকআপ নয়')}e.target.value=''};
+$('q').oninput=$('se').onchange=$('so').onchange=draw;
+series();draw();document.getElementById('nojs')?.remove();
+const DICT=`অনলাইন ছবি ও বিবরণ লোড হয়নি। ফাইলটি Chrome-এ খুলে দেখুন।=Online photo and description did not load. Try opening the file in Chrome.
+অনলাইন থেকে তথ্য আনা হচ্ছে…=Loading online information…
+এই মডেলের আলাদা Wikipedia পেজ পাওয়া যায়নি।=No separate Wikipedia page was found for this model.
+স্বাধীন তথ্যভিত্তিক প্রজেক্ট, Samsung Electronics-এর সাথে কোনো সম্পর্ক নেই। এগুলো নমুনা তথ্য, অফিসিয়াল সোর্সের সাথে প্রতিটি রেকর্ড যাচাই করা হয়নি। অঞ্চলভেদে প্রসেসর ও স্পেক আলাদা হতে পারে।=Independent information project, not affiliated with Samsung Electronics. This is sample data and not every record is verified against official sources. Processors and specs can differ by region.
+অন্তত ২টি ডিভাইসের "তুলনা" বাটন চাপুন।=Tap "Compare" on at least 2 phones.
+পুরনো মডেল, নতুন দাম যোগ করা হয়নি=Older model, no new price added
+দোকানভেদে ভিন্ন=varies by shop
+অফিসিয়াল তথ্য খুঁজুন=Search official information
+Wikipedia-তে আরও পড়ুন=Read more on Wikipedia
+ছবির উৎস=Photo source
+নমুনা চিত্র, আসল ডিজাইন নয়=Sample drawing, not the real design
+নিজের ছবি যোগ করুন=Add your own photo
+দাম, AnTuTu ও রং লিখুন=Enter price, AnTuTu and colors
+বর্তমান দাম (বাংলাদেশ)=Current price (Bangladesh)
+রং (কমা দিয়ে)=Colors (comma separated)
+AnTuTu স্কোর=AnTuTu score
+কিছু তথ্য এখনো যোগ হয়নি।=Some information has not been added yet.
+কিছু পাওয়া যায়নি। অন্য নাম লিখে দেখুন।=Nothing found. Try another name.
+নাম, প্রসেসর বা সাল দিয়ে খুঁজুন=Search by name, processor or year
+তথ্য পাওয়া যায়নি=Information not available
+দাম পাওয়া যায়নি=Price not available
+অফিসিয়াল:=Official:
+কিছু দোকানে=some shops from
+আনঅফিসিয়াল আনুমানিক=unofficial about
+ডিসেম্বর ২০২৬=December 2026
+থেকে;= from;
+থেকে=from
+প্রসেসর অনুযায়ী=based on processor
+আনুমানিক=Approx.
+প্রায়=About
+অজানা=Unknown
+ডিসপ্লে (ইঞ্চি)=Display (inches)
+ব্যাটারি (mAh)=Battery (mAh)
+প্রসেসর ও GPU=Processor & GPU
+প্রসেসর=Processor
+ডিসপ্লে=Display
+ব্যাটারি=Battery
+মাপ ও ওজন=Size & weight
+ওজন=Weight
+বডি=Body
+সামনে ও পেছনে=front and back
+প্লাস্টিক ফ্রেম=plastic frame
+অ্যালুমিনিয়াম ফ্রেম=aluminium frame
+টাইটানিয়াম ফ্রেম=titanium frame
+সফটওয়্যার=Software
+লঞ্চে=At launch
+৬টি পর্যন্ত বড় আপডেট=up to 6 major updates
+নেটওয়ার্ক ও সিম=Network & SIM
+বা Nano=or Nano
+রিয়ার ক্যামেরা=Rear camera
+সেলফি=Selfie
+সাউন্ড=Sound
+চার্জিং=Charging
+সেন্সর=Sensors
+সুরক্ষা=Protection
+RAM ও স্টোরেজ=RAM & storage
+সেভ করার জায়গা নেই=No storage space
+এই ব্রাউজারে সেভ করা যাচ্ছে না=Cannot save in this browser
+সর্বোচ্চ ৪টি ডিভাইস=Maximum 4 devices
+অঞ্চলভেদে ভিন্ন=Varies by region
+নমুনা ফোন=Sample phone
+ফাইলটি সঠিক ব্যাকআপ নয়=This is not a valid backup file
+সব সিরিজ=All series
+নতুন আগে=Newest first
+পুরনো আগে=Oldest first
++ ফোন যোগ=+ Add phone
+ব্যাকআপ=Backup
+ইমপোর্ট=Import
+টি ডিভাইস= devices
+বিস্তারিত=Details
+তুলনা=Compare
+পছন্দ=Favorites
+সেটিংস=Settings
+বন্ধ করুন=Close
+সেভ করুন=Save
+সম্পাদনা=Edit
+নিশ্চিত? আবার চাপুন=Sure? Tap again
+মুছুন=Delete
+থিম=Theme
+ভাষা=Language
+ডার্ক=Dark
+লাইট=Light
+বেগুনি=Violet
+কালো=Black
+সিরিজ=Series
+নাম=Name
+সাল=Year
+দাম=Price
+রং=Colors`.split('\n').map(l=>l.split('=')).sort((a,b)=>b[0].length-a[0].length);
+let LANG=load('si_lang','bn'),THEME=load('si_theme','dark');
+const tr=t=>LANG==='en'?DICT.reduce((x,[a,b])=>x.split(a).join(b),t):t;
+function translate(){if(typeof NodeFilter==='undefined')return;const w=document.createTreeWalker(document.body,NodeFilter.SHOW_TEXT);let n;while(n=w.nextNode()){if(n.parentNode.nodeName==='SCRIPT')continue;if(n._t!==n.nodeValue)n._o=n.nodeValue;n.nodeValue=n._t=tr(n._o)}
+$('q').placeholder=tr('নাম, প্রসেসর বা সাল দিয়ে খুঁজুন');document.documentElement.lang=LANG}
+function apply(){document.documentElement.className=THEME==='dark'?'':THEME;try{localStorage.setItem('si_theme',JSON.stringify(THEME));localStorage.setItem('si_lang',JSON.stringify(LANG))}catch(e){}translate()}
+function settings(){const row=(cur,attr,list)=>`<div class="row">${list.map(([v,n])=>`<button type="button" data-${attr}="${v}" class="${v===cur?'on':''}">${n}</button>`).join('')}</div>`;
+$('body').innerHTML=`<h2>সেটিংস</h2><h3>থিম</h3>${row(THEME,'th',[['dark','ডার্ক'],['light','লাইট'],['amoled','AMOLED কালো'],['violet','বেগুনি']])}<h3 style="margin-top:16px">ভাষা</h3>${row(LANG,'ln',[['bn','বাংলা'],['en','English']])}`;
+$('body').querySelectorAll('[data-th],[data-ln]').forEach(b=>b.onclick=()=>{if(b.dataset.th)THEME=b.dataset.th;else LANG=b.dataset.ln;settings();apply()});if(!d.open)d.showModal()}
+$('th').onclick=settings;
+if(typeof MutationObserver!=='undefined')new MutationObserver(translate).observe(document.body,{childList:true,subtree:true});
+apply();
+const hd=document.querySelector?.('header');
+if(hd){const ar=document.createElement('button');ar.type='button';ar.id='ar';ar.textContent='▼';ar.setAttribute('aria-label','মেনু খুলুন বা গুটিয়ে রাখুন');hd.appendChild(ar);
+let openedAt=null,startY=null;
+const set=mini=>{if(mini===hd.classList.contains('mini'))return;const before=hd.offsetHeight;hd.classList.toggle('mini',mini);
+const gap=parseFloat(hd.style.marginBottom)||0;hd.style.marginBottom=mini?Math.max(0,before-hd.offsetHeight)+'px':'0px';ar.textContent=mini?'▼':'▲';ar.setAttribute('aria-expanded',String(!mini))};
+addEventListener('scroll',()=>{const y=scrollY;if(y<20){openedAt=null;set(false);hd.classList.remove('low')}else if(y>200){hd.classList.add('low');if(openedAt===null||Math.abs(y-openedAt)>60){openedAt=null;set(true)}}},{passive:true});
+const toggle=()=>{const mini=hd.classList.contains('mini');openedAt=mini?scrollY:null;set(!mini)};
+ar.onclick=toggle;
+hd.addEventListener('touchstart',e=>{startY=e.touches[0].clientY},{passive:true});
+hd.addEventListener('touchend',e=>{if(startY===null)return;const dy=e.changedTouches[0].clientY-startY;startY=null;if(Math.abs(dy)>24&&(dy>0)===hd.classList.contains('mini'))toggle()},{passive:true})}
+</script></body></html>
